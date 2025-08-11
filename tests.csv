@@ -1,0 +1,21 @@
+folder_name,test_name,step_description,step_expected_result
+CLI Commands,Display Help Information,Run 'yarn tq --help',Display main help with available commands and options
+CLI Commands,Display Help Information,Run 'yarn tq projects --help',Display projects command help with available options
+CLI Commands,Display Version,Run 'yarn tq --version',Display version 1.0.0
+API Integration,Fetch Projects Without Auth,Run 'yarn tq projects' without API key,Either display projects list or authentication error message
+API Integration,Fetch Projects With Auth,Run 'yarn tq projects -k <API_KEY>' with valid API key,Display list of projects from TestQuality API
+API Integration,Fetch Projects JSON Format,Run 'yarn tq projects --json',Output projects in JSON format with proper indentation
+API Integration,Custom API URL,Run 'yarn tq projects -u https://custom.api.url',Attempt to fetch from custom URL
+API Integration,Handle Network Error,Disconnect network and run 'yarn tq projects',Display network error message gracefully
+API Integration,Handle Invalid API Key,Run 'yarn tq projects -k INVALID_KEY',Display authentication error message
+API Integration,Handle Empty Projects List,Run command when no projects exist,Display 'No projects found.' message
+Build Process,TypeScript Compilation,Run 'yarn build',Compile TypeScript files to JavaScript in dist folder
+Build Process,TypeScript Compilation,Check dist/index.js exists after build,File exists with compiled JavaScript code
+Build Process,TypeScript Type Checking,Run 'yarn build' with type errors in code,TypeScript compiler reports type errors
+Development,Run in Dev Mode,Run 'yarn dev projects',Execute TypeScript directly without compilation
+Development,Run in Dev Mode,Run 'yarn tq projects',Execute using tsx for development testing
+Production,Run Compiled Version,Run 'yarn start projects' after build,Execute compiled JavaScript from dist folder
+Error Handling,Invalid Command,Run 'yarn tq invalid-command',Display error message for unknown command
+Error Handling,Missing Required Options,Run command that requires options without providing them,Display appropriate error message
+Error Handling,API Response Error,Mock API returning error status,Display HTTP error status message
+Error Handling,Malformed JSON Response,Mock API returning invalid JSON,Display parsing error message
