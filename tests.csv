@@ -19,3 +19,13 @@ Error Handling,Invalid Command,Run 'yarn tq invalid-command',Display error messa
 Error Handling,Missing Required Options,Run command that requires options without providing them,Display appropriate error message
 Error Handling,API Response Error,Mock API returning error status,Display HTTP error status message
 Error Handling,Malformed JSON Response,Mock API returning invalid JSON,Display parsing error message
+Tests Command,Display Tests Help,Run 'yarn tq tests --help',Display tests command help with available options
+Tests Command,Fetch Tests Without Auth,Run 'yarn tq tests' without API key,Either display tests list or authentication error message
+Tests Command,Fetch Tests With Auth,Run 'yarn tq tests -k <API_KEY>' with valid API key,Display list of tests from TestQuality API
+Tests Command,Fetch Tests JSON Format,Run 'yarn tq tests --json',Output tests in JSON format with proper indentation
+Tests Command,Display Test Steps,Run 'yarn tq tests' when tests have steps,Display test name folder and step details with expected results
+Tests Command,Custom API URL for Tests,Run 'yarn tq tests -u https://custom.api.url',Attempt to fetch tests from custom URL
+Tests Command,Handle Empty Tests List,Run 'yarn tq tests' when no tests exist,Display 'No tests found.' message
+Tests Command,Handle Network Error for Tests,Disconnect network and run 'yarn tq tests',Display network error message gracefully
+Tests Command,Handle Invalid API Key for Tests,Run 'yarn tq tests -k INVALID_KEY',Display authentication error message
+Tests Command,Display Test Folder Information,Run 'yarn tq tests' with tests that have folder_name,Display folder name for each test
