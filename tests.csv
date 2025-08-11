@@ -19,3 +19,14 @@ Error Handling,Invalid Command,Run 'yarn tq invalid-command',Display error messa
 Error Handling,Missing Required Options,Run command that requires options without providing them,Display appropriate error message
 Error Handling,API Response Error,Mock API returning error status,Display HTTP error status message
 Error Handling,Malformed JSON Response,Mock API returning invalid JSON,Display parsing error message
+Folder Commands,Display Folders Help,Run 'yarn tq folders --help',Display folders command help with available options
+Folder Commands,Fetch All Folders,Run 'yarn tq folders',Either display folders list or authentication error message
+Folder Commands,Fetch Folders With Auth,Run 'yarn tq folders -k <API_KEY>' with valid API key,Display list of folders from TestQuality API
+Folder Commands,Fetch Folders By Project,Run 'yarn tq folders -p <PROJECT_ID>' with valid project ID,Display folders filtered by project ID
+Folder Commands,Fetch Folders JSON Format,Run 'yarn tq folders --json',Output folders in JSON format with proper indentation
+Folder Commands,Invalid Project ID,Run 'yarn tq folders -p invalid',Display error message for invalid project ID
+Folder Commands,Handle Empty Folders List,Run command when no folders exist,Display 'No folders found.' message
+Folder Commands,Custom API URL for Folders,Run 'yarn tq folders -u https://custom.api.url',Attempt to fetch folders from custom URL
+Folder Commands,Folders With Parent ID,Run 'yarn tq folders' with folders that have parent_id,Display folders showing parent ID relationship
+Folder Commands,Network Error for Folders,Disconnect network and run 'yarn tq folders',Display network error message gracefully
+Folder Commands,Invalid API Key for Folders,Run 'yarn tq folders -k INVALID_KEY',Display authentication error message
