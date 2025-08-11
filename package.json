@@ -1,0 +1,25 @@
+{
+  "name": "pr-test-example",
+  "packageManager": "yarn@4.9.2",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "tq": "tsx src/index.ts"
+  },
+  "bin": {
+    "tq-cli": "./dist/index.js"
+  },
+  "dependencies": {
+    "@types/commander": "^2.12.5",
+    "@types/node": "^24.2.1",
+    "@types/node-fetch": "^2.6.13",
+    "commander": "^14.0.0",
+    "node-fetch": "^3.3.2",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3"
+  }
+}
